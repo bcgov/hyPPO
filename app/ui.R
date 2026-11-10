@@ -97,9 +97,9 @@ ui <- page_navbar(
             "Salmon River",
             "Rosewall Creek",
             "Windermere Creek",
-            "Juliet Creek near Mouth",
-            "Ralph River at the Mouth",
-            "Yale Creek at the Mouth"
+            "Juliet Creek",
+            "Ralph River",
+            "Yale Creek"
           )
         )
       ),
