@@ -96,7 +96,10 @@ ui <- page_navbar(
             "Lost Shoe",
             "Salmon River",
             "Rosewall Creek",
-            "Windermere Creek"
+            "Windermere Creek",
+            "Juliet Creek near Mouth",
+            "Ralph River at the Mouth",
+            "Yale Creek at the Mouth"
           )
         )
       ),

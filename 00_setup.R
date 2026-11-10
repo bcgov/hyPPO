@@ -61,7 +61,10 @@ sites <- list(
   "08MH0062", # added sites 2026-03-23
   "08MH0059",
   "08NA0002", # added 2026-04-27
-  "08HB0044"
+  "08HB0044",
+  "08LG0017", # added 2026-11-10
+  "08HD0004", # added 2026-11-10
+  "08MF0005" # added 2026-11-10
 )
 
 ts_sites <- list(
@@ -81,7 +84,10 @@ ts_sites <- list(
   "08MH0062", # added sites 2026-03-23
   "08MH0059",
   "08NA0002", # added 2026-04-27
-  "08HB0044"
+  "08HB0044",
+  "08LG0017", # added 2026-11-10
+  "08HD0004", # added 2026-11-10
+  "08MF0005" # added 2026-11-10
 ) # removed corkscrew - no ts data yet
 
 site <- "08MH0041"
