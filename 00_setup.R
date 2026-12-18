@@ -23,6 +23,7 @@ library(ggplot2)
 library(envreportutils)
 library(stringr)
 library(forcats)
+library(karly)
 
 if (!dir.exists('out')) {
   dir.create('out')
